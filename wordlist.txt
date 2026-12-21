@@ -1,0 +1,13 @@
+www
+api
+dev
+staging
+admin
+mail
+vpn
+test
+portal
+blog
+app
+cdn
+static
